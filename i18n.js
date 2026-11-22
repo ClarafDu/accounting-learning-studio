@@ -7,6 +7,7 @@ const entries=[
 ['依据现有 Lecture 1–7 整理的原创教学解释与自编练习。课件页码按 PDF 页序标注。尚未收到的后续课件不计入已覆盖范围；这些练习不是教师原题或考试预测。','Original teaching explanations and practice based on Lectures 1–7. Page references use PDF page order. Future slides are not counted as covered. These are not instructor exam questions or exam predictions.']
 ];
 entries.push(['期中模拟','Midterm practice']);
+entries.push(['术语对照','Bilingual glossary'],['基础与报表','Foundations & statements'],['记账与时间','Entries & timing'],['收入与往来','Revenue & balances'],['存货与费用','Inventory & expenses'],['周转与现金','Working capital & cash'],['税与每股指标','Tax & per-share measures']);
 const dictionary=new Map(entries);
 const rules=[
  [/^学习空间 \/ 知识地图 \/ 进入学习$/,'Study space / Knowledge map / Lesson'],[/^学习空间 \/ 知识关联$/,'Study space / Connections'],[/^学习空间 \/ 综合练习$/,'Study space / Mixed practice'],[/^学习空间 \/ (.+)$/,(_,p)=>`Study space / ${dictionary.get(p)||p}`],
