@@ -1,4 +1,4 @@
-const CACHE='xunzhang-v1-20261102-lecture8-r1';
+const CACHE='xunzhang-v1-20261102-course-strip-r1';
 const ROOT=new URL('./',self.location.href);
 const FILES=['./','midterm/','index.html','styles.css','app.js','core.js','labs.js','i18n.js','content/glossary.js','content/glossary-expanded.js','content/index.js','content/lectures-1-2.js','content/lectures-3-4.js','content/lectures-5-6.js','content/lecture-7.js','content/lecture-8.js','icon.svg','manifest.webmanifest'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(f=>new URL(f,ROOT).href))).then(()=>self.skipWaiting()));});
