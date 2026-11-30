@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {lectures,nodes,nodeById,questions} from '../content/index.js';
 
-assert.equal(lectures.length,8);
+assert.equal(lectures.length,9);
 assert.equal(new Set(nodes.map(n=>n.id)).size,nodes.length,'Knowledge IDs must be unique');
 assert.equal(new Set(questions.map(q=>q.id)).size,questions.length,'Question IDs must be unique');
 for(const lecture of lectures){
